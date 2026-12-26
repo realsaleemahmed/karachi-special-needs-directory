@@ -112,8 +112,6 @@
       <section class="sec mist" id="needs"><div class="wrap split"><img class="arch" src="assets/physio.jpg" alt="${T.altPhysio}" loading="lazy"><div><h2 class="title">${T.needsTitle}</h2><p class="lead">${T.needsSub}</p>
         <ul class="needs">${Object.entries(T.cond).map(([k, v]) => `<li><a href="directory.html?need=${k}">${icon(k)}<strong>${v}</strong><span>${sp.filter(o => o.conditions.includes(k)).length}</span></a></li>`).join("")}</ul></div></div></section>
       <section class="sec green"><div class="wrap"><div class="head"><h2 class="title">${T.schemesTitle}</h2><p class="lead">${T.schemesSub}</p></div><div class="picks">${pick.map(s => `<a href="schemes.html#${esc(s.id)}">${icon("bank")}<strong>${esc(lang === "ur" && s.title_ur || s.title)}</strong><span>${esc(lang === "ur" && s.benefit_ur || s.benefit)}</span></a>`).join("")}</div><a class="btn sun" href="schemes.html">${T.allSchemes}</a></div></section>
-      <section class="sec"><div class="wrap"><div class="head"><h2 class="title">${T.trustTitle}</h2><p class="lead">${T.trustSub}</p></div>
-        <dl class="trust"><div class="ok"><dt>${icon("check")}${T.confirmed}</dt><dd>${T.confirmedT}</dd></div><div class="ask"><dt>${icon("ask")}${T.call}</dt><dd>${T.callT}</dd></div></dl></div></section>
       <section class="cta"><div class="wrap"><h2 class="title">${T.supportTitle}</h2><p class="lead">${T.supportSub}</p><a class="btn" href="directory.html?group=support">${T.supportBtn}</a></div><img class="scene" src="assets/hero.svg" alt="" loading="lazy"></section>`;
     },
 
