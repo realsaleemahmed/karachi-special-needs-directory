@@ -102,7 +102,7 @@ html[lang=ur] .brand { font-size: 1.05rem; line-height: 1.9; letter-spacing: 0; 
 dialog { border: 0; border-radius: 24px; padding: 28px; width: min(500px, 100% - 32px); color: var(--ink); } dialog::backdrop { background: rgb(10 54 41 / .6); } dialog form { display: grid; gap: 16px; }
 
 #footer { background: var(--green-d); color: #C4DACF; } .foot { display: grid; grid-template-columns: 2fr 1fr 1.5fr; gap: 56px; padding-block: 60px 44px; } .foot .brand { margin-bottom: 16px; color: var(--white); } .foot h2 { font-size: 1.15rem; letter-spacing: 0; color: var(--white); margin-bottom: 12px; } .foot nav a { display: block; color: #C4DACF; text-decoration: none; padding: 3px 0; } #footer a:hover { color: var(--white); text-decoration: underline; }
-.credit { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding-block: 18px; border-top: 1px solid #2C5B4B; } .credit a, .credit .link { color: var(--white); font-weight: 600; }
+.credit { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding-block: 18px; border-top: 1px solid #2C5B4B; } .by { display: flex; flex-wrap: wrap; gap: 4px 24px; } .credit strong { color: var(--white); font-weight: 600; } .credit a, .credit .link { color: var(--white); font-weight: 600; }
 
 @media (max-width: 1080px) { .org { grid-template-columns: 1fr; } .org-act { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: flex-start; } .org-act .btns { justify-content: flex-start; } .districts, .picks { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 899px) {

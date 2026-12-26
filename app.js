@@ -71,7 +71,7 @@
       <div><p class="brand"><img src="assets/icon.svg" alt="" width="36" height="36"><span>${T.siteName}</span></p><p>${T.footAbout}</p></div>
       <nav aria-label="${T.fDistrict}"><h2>${T.fDistrict}</h2>${DISTRICTS.map(d => `<a href="directory.html?district=${d}">${T.dn(T.d[d])}</a>`).join("")}</nav>
       <nav aria-label="${T.fNeed}"><h2>${T.fNeed}</h2>${Object.entries(T.cond).map(([k, v]) => `<a href="directory.html?need=${k}">${v}</a>`).join("")}</nav>
-      </div><div class="wrap credit"><span>${T.footUpdated}</span><button type="button" class="link" data-correct="">${T.suggest}</button><span>${T.design} <a href="${safeUrl(SITE.designer.url)}" target="_blank" rel="noopener">${ltr(SITE.designer.name)}</a></span></div>`;
+      </div><div class="wrap credit"><span>${T.footUpdated}</span><button type="button" class="link" data-correct="">${T.suggest}</button><span class="by">${SITE.projectBy ? `<span>${T.projectBy} <strong>${ltr(SITE.projectBy)}</strong></span>` : ""}<span>${T.design} <a href="${safeUrl(SITE.designer.url)}" target="_blank" rel="noopener">${ltr(SITE.designer.name)}</a></span></span></div>`;
     badge();
   }
   function badge() { const n = $("#saved-n"); if (n) { n.textContent = saved.length; n.hidden = !saved.length; } }

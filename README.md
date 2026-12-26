@@ -34,4 +34,4 @@ To correct a listing, open an issue or use "Suggest a correction" on the site.
 
 Code: [MIT](LICENSE). Photos: Unsplash License, credited in `assets/CREDITS.txt`.
 
-Design by [Saleem Ahmed](https://saleemahmed.vercel.app/)
+A project by Abdullah Shah. Design by [Saleem Ahmed](https://saleemahmed.vercel.app/)
